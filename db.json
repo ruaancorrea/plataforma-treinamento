@@ -1,0 +1,26 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "joao",
+      "password": "abc",
+      "role": "viewer"
+    }
+  ],
+  "treinamentos": [
+    {
+      "id": 1,
+      "titulo": "Bem-Vindo à Nova Plataforma!",
+      "descricao": "Este é um treinamento de exemplo para demonstrar o funcionamento da plataforma. Use o painel de admin para adicionar mais conteúdo.",
+      "linkVideo": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "linkAnexo": "",
+      "categoria": "Geral"
+    }
+  ]
+}
